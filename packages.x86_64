@@ -94,7 +94,7 @@ pv
 qemu-guest-agent
 refind
 reflector
-reiserfsprogs
+# reiserfsprogs
 rp-pppoe
 rsync
 rxvt-unicode-terminfo
@@ -159,7 +159,6 @@ pipewire-pulse
 pipewire-v4l2
 pipewire-x11-bell
 pipewire-zeroconf
-oh-my-zsh-git
 yavalinux-system-git
 alci-calamares
 ainyava-calamares-git
