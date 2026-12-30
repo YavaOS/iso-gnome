@@ -9,7 +9,6 @@ bcachefs-tools
 bind
 bolt
 brltty
-broadcom-wl
 btrfs-progs
 clonezilla
 cloud-init
@@ -190,7 +189,6 @@ pulseaudio
 pulseaudio-alsa
 
 # bluetooth
-blueberry
 bluez
 bluez-libs
 bluez-utils
@@ -207,7 +205,6 @@ networkmanager-openconnect
 networkmanager-openvpn
 networkmanager-pptp
 networkmanager-vpnc
-networkmanager-qt5
 openresolv
 rtl8821cu-morrownr-dkms-git
 
@@ -344,9 +341,9 @@ nvm
 # sing-geoip
 # sing-geosite
 openvpn
-# telegram-desktop
-# discord
-google-chrome
+telegram-desktop
+discord
+# google-chrome
 # anydesk-bin
 firefox
 
