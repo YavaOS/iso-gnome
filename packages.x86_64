@@ -182,14 +182,11 @@ gst-plugins-good
 gst-plugins-ugly
 gstreamer
 libdvdcss
-pulseaudio
-pulseaudio-alsa
 
 # bluetooth
 bluez
 bluez-libs
 bluez-utils
-pulseaudio-bluetooth
 
 # network
 avahi
@@ -202,7 +199,6 @@ networkmanager-openconnect
 networkmanager-openvpn
 networkmanager-pptp
 networkmanager-vpnc
-openresolv
 
 # printer
 cups
