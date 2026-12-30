@@ -120,7 +120,6 @@ usbutils
 # vim
 # virtualbox-guest-utils-nox
 vpnc
-wezterm-terminfo
 wireless-regdb
 wireless_tools
 wpa_supplicant
@@ -135,7 +134,6 @@ dialog
 dnsutils
 linux-lts-headers
 base-devel
-aic94xx-firmware
 i2c-tools
 libffi
 dkms
@@ -143,7 +141,6 @@ expect
 gnupg
 logrotate
 ntp
-upd72020x-fw
 # wd719x-firmware
 wget
 curl
@@ -206,7 +203,6 @@ networkmanager-openvpn
 networkmanager-pptp
 networkmanager-vpnc
 openresolv
-rtl8821cu-morrownr-dkms-git
 
 # printer
 cups
@@ -254,14 +250,12 @@ ffmpegthumbnailer
 file-roller
 geary
 gedit
-gedit-plugins
 gnome-calculator
 gnome-disk-utility
 gnome-shell-extensions
 gvfs
 gvfs-afc
 gvfs-goa
-gvfs-google
 gvfs-gphoto2
 gvfs-mtp
 gvfs-nfs
@@ -273,7 +267,6 @@ kvantum
 ainyava-gnome-git
 ainyava-gnome-configs-git
 ainyava-gnome-extensions-git
-pop-launcher-git
 
 # cli-tools
 dconf-editor
